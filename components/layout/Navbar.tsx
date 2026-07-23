@@ -1,4 +1,5 @@
 ﻿"use client";
+import { siteConfig } from "@/lib/site";
 
 import * as React from "react";
 import Link from "next/link";
