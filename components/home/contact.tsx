@@ -127,7 +127,9 @@ export default function Contact(): React.JSX.Element {
 
           <div className="prose max-w-none text-stone-700">
             <h3 className="font-serif text-2xl">Booking & Contact</h3>
-            <p>Prefer to call? Reach us at <a href="tel:+911234567890" className="text-stone-900 underline">+91 12345 67890</a>.</p>
+            <p>Prefer to call? Reach us at <a href={`tel:${siteConfig.phone}`}>
+  {siteConfig.phone}
+</a>.</p>
             <p className="mt-4">We usually reply within a few hours. For urgent requests, please call.</p>
 
             <div className="mt-6">
