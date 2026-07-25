@@ -42,10 +42,10 @@ export const metadata: Metadata = {
     siteName: "SilverRay Villa",
     images: [
       {
-        url: SEO.image,
+        url: `${SEO.url}/opengraph-image.png`,
         width: 1200,
         height: 630,
-        alt: "Luxury Private Pool Villa in Lonavala with Mountain View & Home Theatre",
+         alt: "SilverRay Villa",
       },
     ],
     locale: "en_US",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SEO.title,
     description: SEO.description,
-    images: [SEO.image],
+    images: [`${SEO.url}/opengraph-image.png`],
     creator: SEO.twitterHandle,
   },
   robots: {
