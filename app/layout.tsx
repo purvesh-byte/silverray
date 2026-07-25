@@ -22,7 +22,7 @@ keywords: [
     "luxury accommodation",
     "Lonavala tourism",
   ],
-  url: "https://www.silverrayvilla.com",
+  url: "https://silverray.vercel.app",
   image: "/opengraph-image.png",
   twitterHandle: "@silverrayvilla",
 };
