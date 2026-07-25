@@ -6,7 +6,7 @@ import { scrollToContact } from "@/lib/scrollToContact";
 import { motion, type Variants, useScroll, useTransform } from "framer-motion"
 import { ArrowRight, ChevronDown } from "lucide-react"
 import Image from "next/image"
-
+import { siteConfig } from "@/lib/site";
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
   visible: {

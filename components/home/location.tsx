@@ -1,10 +1,11 @@
 "use client"
 import * as React from "react";
 import { motion } from "framer-motion";
+import { siteConfig } from "@/lib/site";
 
 const Location = (): React.JSX.Element => {
   const openMapUrl =
-  "https://www.google.com/maps/search/?api=1&query=18.759927,73.396652";
+  "https://www.google.com/maps/search/?api=1&query=" + siteConfig.latitude + "," + siteConfig.longitude;
 
 const directionsUrl =
   "https://www.google.com/maps/dir/?api=1&destination=18.759927,73.396652";

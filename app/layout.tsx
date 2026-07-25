@@ -5,11 +5,12 @@ import { Analytics } from "@vercel/analytics/react";
 import { siteConfig } from "@/lib/site";
 
 const SEO = {
-  title:
-    "SilverRay Villa | Luxury Private Pool Villa in Lonavala with Mountain View & Home Theatre",
+  title: "SilverRay Villa | Luxury Private Pool Villa in Lonavala",
+
   description:
-    "Discover SilverRay Villa, a private luxury villa in Lonavala with a pristine pool, an exclusive home theatre lounge, and breathtaking mountain views. Perfect for a serene getaway or a lavish celebration, our villa offers unparalleled comfort, modern amenities, and easy access to local attractions. Book your stay for an unforgettable experience of elegance and tranquility.",
-  keywords: [
+    "Escape to SilverRay Villa, a luxury private pool villa in Lonavala with mountain views, a private pool, home theatre, and premium amenities.",
+    
+keywords: [
     "private villa Lonavala",
     "luxury villa with pool",
     "villa with home theatre",

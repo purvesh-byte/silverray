@@ -1,4 +1,5 @@
 "use client"
+import { siteConfig } from "@/lib/site";
 import { motion } from 'framer-motion';
 import { Mail, MapPin, Phone } from 'lucide-react';
 import Link from 'next/link';

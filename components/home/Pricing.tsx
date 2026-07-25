@@ -1,5 +1,5 @@
 "use client"
-
+import { siteConfig } from "@/lib/site";
 import { scrollToContact } from "@/lib/scrollToContact";
 import { motion } from "framer-motion"
 import {

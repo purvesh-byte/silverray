@@ -2,6 +2,7 @@
 
 import * as React from "react"
 import { motion } from "framer-motion"
+import { siteConfig } from "@/lib/site";
 
 export default function Contact(): React.JSX.Element {
   const [name, setName] = React.useState<string>("")
