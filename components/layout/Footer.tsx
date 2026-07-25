@@ -2,9 +2,10 @@
 import { siteConfig } from "@/lib/site";
 import { motion } from 'framer-motion';
 import { Mail, MapPin, Phone } from 'lucide-react';
-import Link from 'next/link';
+
 import React from 'react';
 import { FaFacebook, FaInstagram, FaXTwitter } from 'react-icons/fa6';
+import Link from "next/link";
 
 const Footer: React.FC = () => {
     return (
@@ -43,25 +44,32 @@ const Footer: React.FC = () => {
                     <ul className="space-y-2">
                         <li className="flex items-center">
                             <Phone className="w-5 h-5 mr-2" />
-                            <a href="tel:+911234567890" className="hover:text-gray-900 transition-colors">+91 12345 67890</a>
+                           <a
+  href={`tel:${siteConfig.phone}`}
+  className="hover:text-gray-900 transition-colors"
+>
+  {siteConfig.phone}
+</a>
                         </li>
                         <li className="flex items-center">
                             <Mail className="w-5 h-5 mr-2" />
-                            <a href="mailto:hello@silverrayvilla.com" className="hover:text-gray-900 transition-colors">hello@silverrayvilla.com</a>
+                            <a href={`mailto:${siteConfig.email}`} className="hover:text-gray-900 transition-colors">
+                                {siteConfig.email}
+                            </a>
                         </li>
                         <li className="flex items-center">
                             <MapPin className="w-5 h-5 mr-2" />
-                            <span>SilverRay Villa, Lonavala, Maharashtra</span>
+                            <span>{siteConfig.address}</span>
                         </li>
                     </ul>
                     <div className="flex space-x-4 mt-4">
-                        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
+                        <a href={siteConfig.instagram} target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
                             <FaInstagram className="w-6 h-6" />
                         </a>
-                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
+                        <a href={siteConfig.facebook} target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
                             <FaFacebook className="w-6 h-6" />
                         </a>
-                        <a href="https://wa.me/911234567890" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
+                        <a href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-gray-900 transition-colors">
                             <FaXTwitter className="w-6 h-6" />
                         </a>
                     </div>
@@ -72,9 +80,20 @@ const Footer: React.FC = () => {
             <div className="mt-12 border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
                 <p>&copy; 2026 SilverRay Villa. All rights reserved.</p>
                 <div className="flex space-x-4 mt-4 md:mt-0">
-                    <Link href="#" className="hover:text-gray-900 transition-colors">Privacy Policy</Link>
-                    <Link href="#" className="hover:text-gray-900 transition-colors">Terms & Conditions</Link>
-                </div>
+    <Link
+        href="/privacy-policy"
+        className="hover:text-gray-900 transition-colors"
+    >
+        Privacy Policy
+    </Link>
+
+    <Link
+        href="/terms-and-conditions"
+        className="hover:text-gray-900 transition-colors"
+    >
+        Terms & Conditions
+    </Link>
+</div>
             </div>
         </motion.footer>
     );
