@@ -8,7 +8,7 @@ const SEO = {
   title: "SilverRay Villa | Luxury Private Pool Villa in Lonavala",
 
   description:
-    "Escape to SilverRay Villa, a luxury private pool villa in Lonavala with mountain views, a private pool, home theatre, and premium amenities.",
+  "Luxury private pool villa in Lonavala with mountain views, home theatre, modern amenities, and a relaxing getaway.",
     
 keywords: [
     "private villa Lonavala",

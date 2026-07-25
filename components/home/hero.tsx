@@ -116,15 +116,16 @@ export default function Hero() {
             className="mt-10 flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row"
           >
             <a
-              onClick={scrollToContact}
-              className="group inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-medium text-stone-950 shadow-[0_18px_55px_rgba(0,0,0,0.28)] transition duration-300 hover:bg-stone-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto"
-            >
-              Book Your Stay
-              <ArrowRight
-                aria-hidden="true"
-                className="size-4 transition-transform duration-300 group-hover:translate-x-0.5"
-              />
-            </a>
+  href="#contact"
+  onClick={scrollToContact}
+  className="group inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-white px-7 text-sm font-medium text-stone-950 shadow-[0_18px_55px_rgba(0,0,0,0.28)] transition duration-300 hover:bg-stone-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:w-auto"
+>
+  Book Your Stay
+  <ArrowRight
+    aria-hidden="true"
+    className="size-4 transition-transform duration-300 group-hover:translate-x-0.5"
+  />
+</a>
 
             <a
               href="#gallery"
